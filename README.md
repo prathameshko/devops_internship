@@ -156,8 +156,3 @@ Understood Infrastructure as Code workflow
 Maintained project version control using GitHub
 Created proper technical documentation
 
-![alt text](image-1.png)
-
-![alt text](image-2.png)
-
-![alt text](image-3.png)
