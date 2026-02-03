@@ -1,0 +1,33 @@
+##################################
+# Terraform
+##################################
+
+# Terraform working directory
+.terraform/
+**/.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform lock file (optional)
+.terraform.lock.hcl
+
+##################################
+# OS / Editor junk
+##################################
+.DS_Store
+Thumbs.db
+*.log
+
+##################################
+# VS Code
+##################################
+.vscode/
+
+##################################
+# Node / other junk (future-safe)
+##################################
+node_modules/
